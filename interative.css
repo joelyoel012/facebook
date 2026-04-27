@@ -1,0 +1,54 @@
+@media(max-width: 1242px)
+{
+    /* .Searchgroup{
+        background-color: red;
+    } */
+    .Search-bar{
+        opacity: 0;
+    }
+    /*trata de crear un div recuerda el posisition, sin estos era un toyo*/
+    .SearhBar{
+        background-color: rgb(58, 59, 60);
+        position: absolute;
+      /*  padding: 20px;/* top: 8px; *//* left: 0px; */
+        bottom: 0px;
+        width: 40px;
+        height: 40;
+        border-radius: 43px;
+        
+    }
+}
+@media(max-width: 1214px){
+    /*me quede aqui no funciona */
+    .middle-section{
+        right: 159px;
+        /* background-color: red; */
+    }
+    
+}
+@media(max-width: 1100px){
+    .left-section{
+       opacity: 0;
+       position: unset;
+       top: 0;
+       left: 0;
+       overflow-y:hidden;
+       height: 0;
+    
+    }
+}
+
+.icon-search
+{
+    /* background-color: red;
+    position: absolute;
+    padding: 20px; */
+    /* top: 8px; */
+    /* left: 0px; */
+    /* bottom: 0px;
+    border-radius: 43px; */
+}
+
+
+/*1100
+119*/

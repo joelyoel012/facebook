@@ -1,0 +1,9 @@
+https://www.freeformatter.com/html-validator.html
+estaba utilizando este html validor para mejorar la estructura
+si no te gusta busca otro, en este estaba tratando de eliminar el espacio en ProfilePicture,
+el <!DOCTYPE html> me esta dando error en la pagina no carga el middle completo
+trata de arreglarlo
+https://validator.w3.org/
+
+
+^, or if they all have the same seletor use :nth-child to select a specific element with that selecor and remove the margin

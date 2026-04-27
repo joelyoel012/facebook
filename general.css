@@ -1,0 +1,55 @@
+:root{
+    --bg-dark: rgb(19, 20, 21);
+    --bg-darker: rgb(38, 41, 43);
+    --text-light: rgb(228, 230, 235);
+    --hover-bg: rgb(176 179 184 / 17%);
+    --border-color: rgb(176 179 184 / 26%);
+    --icon-color: rgb(176, 179, 184);
+}
+
+body{
+    padding-bottom: 100000px;
+    background-color: var(--bg-dark);
+    font-family: "Segoe UI Historic", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+/* rgb(115, 107, 94);*/
+/*icons colour: rgb(176, 179, 184)*/
+
+
+.Highlights{
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding-left: 10px;
+    cursor: pointer;
+    width: 360px;
+}
+.Highlights img{
+    height: 36px; 
+    width: 36px; 
+    border-radius: 20px;
+}
+.Highlights p{
+    color: var(--text-light); 
+    font-weight: 600;
+}
+.Highlights span{
+    color: var(--text-light); 
+    font-weight: 600;
+}
+.Highlights:hover{
+    background-color: var(--hover-bg);
+    border-radius: 5px;
+}
+
+
+.Description-Space{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 469px;
+    padding-top: 10px;
+    margin-left: 15px;
+    padding-bottom: 15px;
+}
+

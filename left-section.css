@@ -1,0 +1,74 @@
+.left-section{
+    position: fixed;
+    top: 56px;
+    left: 7px;
+    height: 684px;
+    width: 370px;
+}
+.left-section:hover{
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+/*top: 79px;*/
+.top-left-section{
+    margin-top: 23px;
+    width: 360px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 15px;
+}
+.icons{
+    background-image:url('https://static.xx.fbcdn.net/rsrc.php/v3/yS/r/aW4FjA5PhOT.png');
+    background-size:auto;
+    width:36px;
+    height:36px;
+    background-repeat:no-repeat;
+    display:inline-block
+}
+.Group-Margin{
+    margin-right: 10px;
+}
+
+.more{
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 36px;
+    height: 36px !important;
+    border-radius: 20px;
+    display: flex;
+}
+.bottom-left-section div{
+
+    height: 55px;
+}
+.GameImages{
+    width: 100px;
+    border-radius: 10px !important;
+}
+.more2{
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 36px;
+    height: 36px !important;
+    border-radius: 20px;
+    display: flex;
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    background: rgba(62, 64, 66, 0.438);
+  }
+  
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 20px;
+  }
+  
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
